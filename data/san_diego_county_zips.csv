@@ -1,0 +1,182 @@
+zip,city,zip_type
+91901,Alpine,Standard
+91902,Bonita,Standard
+91903,Alpine,PO Box
+91905,Boulevard,Standard
+91906,Campo,Standard
+91908,Bonita,PO Box
+91909,Chula Vista,PO Box
+91910,Chula Vista,Standard
+91911,Chula Vista,Standard
+91912,Chula Vista,PO Box
+91913,Chula Vista,Standard
+91914,Chula Vista,Standard
+91915,Chula Vista,Standard
+91916,Descanso,Standard
+91917,Dulzura,Standard
+91921,Chula Vista,PO Box
+91931,Guatay,PO Box
+91932,Imperial Beach,Standard
+91933,Imperial Beach,PO Box
+91934,Jacumba,Standard
+91935,Jamul,Standard
+91941,La Mesa,Standard
+91942,La Mesa,Standard
+91943,La Mesa,PO Box
+91944,La Mesa,PO Box
+91945,Lemon Grove,Standard
+91946,Lemon Grove,PO Box
+91948,Mount Laguna,PO Box
+91950,National City,Standard
+91951,National City,PO Box
+91962,Pine Valley,Standard
+91963,Potrero,Standard
+91976,Spring Valley,PO Box
+91977,Spring Valley,Standard
+91978,Spring Valley,Standard
+91979,Spring Valley,PO Box
+91980,Tecate,Standard
+91987,Tecate,Unique
+92003,Bonsall,Standard
+92004,Borrego Springs,Standard
+92007,,Standard
+92008,Carlsbad,Standard
+92009,Carlsbad,Standard
+92010,Carlsbad,Standard
+92011,Carlsbad,Standard
+92013,Carlsbad,PO Box
+92014,Del Mar,Standard
+92018,Carlsbad,PO Box
+92019,El Cajon,Standard
+92020,El Cajon,Standard
+92021,El Cajon,Standard
+92022,El Cajon,PO Box
+92023,Encinitas,PO Box
+92024,Encinitas,Standard
+92025,Escondido,Standard
+92026,Escondido,Standard
+92027,Escondido,Standard
+92028,Fallbrook,Standard
+92029,Escondido,Standard
+92030,Escondido,PO Box
+92033,Escondido,PO Box
+92036,Julian,Standard
+92037,La Jolla,Standard
+92038,La Jolla,PO Box
+92039,La Jolla,PO Box
+92040,Lakeside,Standard
+92046,Escondido,PO Box
+92049,Oceanside,PO Box
+92051,Oceanside,PO Box
+92052,Oceanside,PO Box
+92054,Oceanside,Standard
+92055,Camp Pendleton,PO Box
+92056,Oceanside,Standard
+92057,Oceanside,Standard
+92058,Oceanside,Standard
+92059,Pala,Standard
+92060,,PO Box
+92061,Pauma Valley,Standard
+92064,Poway,Standard
+92065,Ramona,Standard
+92066,Ranchita,Standard
+92067,,PO Box
+92068,San Luis Rey,PO Box
+92069,San Marcos,Standard
+92070,Santa Ysabel,Standard
+92071,Santee,Standard
+92072,Santee,PO Box
+92074,Poway,PO Box
+92075,Solana Beach,Standard
+92078,San Marcos,Standard
+92079,San Marcos,PO Box
+92081,Vista,Standard
+92082,Valley Center,Standard
+92083,Vista,Standard
+92084,Vista,Standard
+92085,Vista,PO Box
+92086,Warner Springs,Standard
+92088,Fallbrook,PO Box
+92091,,Standard
+92092,La Jolla,Unique
+92093,La Jolla,Unique
+92096,San Marcos,Unique
+92101,San Diego,Standard
+92102,San Diego,Standard
+92103,San Diego,Standard
+92104,San Diego,Standard
+92105,San Diego,Standard
+92106,San Diego,Standard
+92107,San Diego,Standard
+92108,San Diego,Standard
+92109,San Diego,Standard
+92110,San Diego,Standard
+92111,San Diego,Standard
+92112,San Diego,PO Box
+92113,San Diego,Standard
+92114,San Diego,Standard
+92115,San Diego,Standard
+92116,San Diego,Standard
+92117,San Diego,Standard
+92118,Coronado,Standard
+92119,San Diego,Standard
+92120,San Diego,Standard
+92121,San Diego,Standard
+92122,San Diego,Standard
+92123,San Diego,Standard
+92124,San Diego,Standard
+92126,San Diego,Standard
+92127,San Diego,Standard
+92128,San Diego,Standard
+92129,San Diego,Standard
+92130,San Diego,Standard
+92131,San Diego,Standard
+92132,San Diego,Unique
+92134,San Diego,Unique
+92135,San Diego,PO Box
+92136,San Diego,Unique
+92137,San Diego,PO Box
+92138,San Diego,PO Box
+92139,San Diego,Standard
+92140,San Diego,Unique
+92142,San Diego,PO Box
+92143,San Ysidro,PO Box
+92145,San Diego,Unique
+92147,San Diego,Unique
+92149,San Diego,PO Box
+92150,San Diego,PO Box
+92152,San Diego,Unique
+92153,San Diego,PO Box
+92154,San Diego,Standard
+92155,San Diego,Unique
+92158,San Diego,Unique
+92159,San Diego,PO Box
+92160,San Diego,PO Box
+92161,San Diego,Unique
+92163,San Diego,PO Box
+92165,San Diego,PO Box
+92166,San Diego,PO Box
+92167,San Diego,PO Box
+92168,San Diego,PO Box
+92169,San Diego,PO Box
+92170,San Diego,PO Box
+92171,San Diego,PO Box
+92172,San Diego,PO Box
+92173,San Ysidro,Standard
+92174,San Diego,PO Box
+92175,San Diego,PO Box
+92176,San Diego,PO Box
+92177,San Diego,PO Box
+92178,Coronado,PO Box
+92179,San Diego,PO Box
+92182,San Diego,Unique
+92186,San Diego,PO Box
+92187,San Diego,Unique
+92191,San Diego,PO Box
+92192,San Diego,PO Box
+92193,San Diego,PO Box
+92195,San Diego,PO Box
+92196,San Diego,PO Box
+92197,San Diego,PO Box
+92198,San Diego,PO Box
+92199,San Diego,Standard

@@ -26,4 +26,4 @@ Team: Rosey Gutierrez, Yufei Meng, Sylvia Zuniga. SDHC host: Devanshi Singh. Fac
 
 ## Data use
 
-`data/` includes files shared by SDHC under the project's NDA (`Q2_Self-Purchased_Estimates.xlsx`, `unemppovsd225_unemp.csv`, `model_unemp.csv`, `predict_unemp.csv`, `SD_inflation_FPL_analysis.xlsx`). **Keep this repository, and any forks always private.**
+`data/` includes files shared by SDHC under the project's NDA (`sdhc_module4_q2_2026_bands.csv`, `Q2_Self-Purchased_Estimates.xlsx`, `unemppovsd225_unemp.csv`, `model_unemp.csv`, `predict_unemp.csv`, `SD_inflation_FPL_analysis.xlsx`). **Keep this repository, and any forks always private.**

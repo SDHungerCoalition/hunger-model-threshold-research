@@ -1,4 +1,4 @@
-# SDHC capstone notebooks (Rosey Gutierrez, Nov 29, 2026)
+# SDHC capstone notebooks (Rosey Gutierrez)
 
 Run each notebook from this `notebooks/` folder; they read files from `../data/` (the repo's `data/` folder). File names below refer to that folder. Uses pandas, numpy, scipy, scikit-learn, matplotlib and openpyxl; no statsmodels needed (OLS is done in NumPy and matches `smf.ols`).
 
@@ -14,12 +14,23 @@ Run each notebook from this `notebooks/` folder; they read files from `../data/`
 | --- | --- | --- |
 | (none: Census API) | ACS 2025 1-year PUMS and B01003 | 225% share, population for 2025 |
 
-`data/bls_cpi_us_1995_2009.xlsx` (added Nov 29) completes RQ2 Section 1b: a 2000 base year reproduces 225%. `data/SD_inflation_FPL_analysis.xlsx` (SDHC's original 225% workbook, found Nov 29) feeds RQ2 Section 1c. `data/hud_fy26_fmrs_revised.xlsx` (HUD FY2026 county FMRs; only a malformed metadata date removed so pandas can read it) and `data/acs2024_b25031_us_san_diego.csv` / `data/acs2025_b25031_us_san_diego.csv` feed RQ2 Section 3. `data/SMU06417400500000001.csv` and `data/SMU06417400500000011.csv` (FRED, Jan 2010 to Oct 2026) feed RQ3/RQ4 Section 4b.
+`data/bls_cpi_us_1995_2009.xlsx` (added Nov 29) completes RQ2 Section 1b: a 2000 base year reproduces 225%. `data/SD_inflation_FPL_analysis.xlsx` (SDHC's original 225% workbook, found Nov 29) feeds RQ2 Section 1c. `data/acs2024_5yr_s1701_zcta_ca.csv` (ACS 2024 5-year S1701, California ZCTAs) and `data/san_diego_county_zips.csv` (181 county ZIPs from zip-codes.com) feed RQ2 Section 7. `data/RPPSERVERENT41740.csv` (BEA housing-rent price parity, 2008–2024, from FRED) and `data/hud_fy26_fmrs_revised.xlsx` (HUD FY2026 county FMRs; only a malformed metadata date removed so pandas can read it) and `data/acs2024_b25031_us_san_diego.csv` / `data/acs2025_b25031_us_san_diego.csv` feed RQ2 Section 3. `data/SMU06417400500000001.csv` and `data/SMU06417400500000011.csv` (FRED, Jan 2010 to Oct 2026) feed RQ3/RQ4 Section 4b.
 
-`data/` contains copies of SDHC files (`Q2_Self-Purchased_Estimates.xlsx`, `SD_inflation_FPL_analysis.xlsx`, `unemppovsd225_unemp.csv`, `model_unemp.csv`, `predict_unemp.csv`); **keep them out of public repos (NDA).**
+`data/sdhc_module4_q2_2026_bands.csv` is SDHC's Q2 2026 food-spending table (Module 4, p. 9), transcribed by hand; `data/sdhc_module4_q2_2026_bands_SOURCE.md` documents the page, survey files and cleaning rules, and RQ2 Section 5 checks the transcription against SDHC's meals column.
+
+`data/` contains copies of SDHC files (`sdhc_module4_q2_2026_bands.csv`, `Q2_Self-Purchased_Estimates.xlsx`, `SD_inflation_FPL_analysis.xlsx`, `unemppovsd225_unemp.csv`, `model_unemp.csv`, `predict_unemp.csv`); keep them out of public repos (NDA).
 
 `data/CASAND5URN.csv`, `data/CASAND5LFN.csv` (FRED, 1990–Sep 2026) `data/bls_cpi_sd_2025.xlsx` (BLS CUURS49ESA0, 2023–2025) and `data/acs2025_b01003_us_san_diego.csv` (ACS 2025 1-year population) added Nov 29 for the 2025 training row.
 
 ## Census API key
 
 `build_training_row.ipynb` reads the key from `CENSUS_API_KEY`. Either put it in a `.env` file at the repo root (see the repo README) or set it as a Windows environment variable (`setx CENSUS_API_KEY "your_key"`, then restart VS Code). The notebook never prints the key.
+
+## Sharing as HTML
+
+Run the notebook top to bottom, save, then from the `notebooks/` folder:
+
+```
+jupyter nbconvert --to html rq2_threshold.ipynb              # with code
+jupyter nbconvert --to html --no-input rq2_threshold.ipynb   # text, tables and charts only (for readers)
+```
