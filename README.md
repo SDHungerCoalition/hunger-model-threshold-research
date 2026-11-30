@@ -20,7 +20,7 @@ Team: Rosey Gutierrez, Yufei Meng, Sylvia Zuniga. SDHC host: Devanshi Singh. Fac
    cd path\to\this\repo
    pip install -r requirements.txt
    ```
-   Or, in VS Code with that environment selected, open a terminal (Terminal → New Terminal) at the repo's top folder and run `pip install -r requirements.txt`.
+   Or, in VS Code with that environment selected, open a terminal (Terminal > New Terminal) at the repo's top folder and run `pip install -r requirements.txt`.
 2. **Open the repo's top folder in VS Code** (not `notebooks/`) and choose the same environment as the notebook kernel.
 3. **Census API key** (only `build_training_row.ipynb` needs it): copy `.env.example` to `.env` in the top folder and paste your key after `CENSUS_API_KEY=` (no quotes needed). Restart the kernel. The notebook should print `Census key found in environment: True`. `.env` is in `.gitignore`, so it is never committed.
 
