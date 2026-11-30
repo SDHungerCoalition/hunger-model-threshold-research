@@ -13,6 +13,7 @@ Run each notebook from this `notebooks/` folder; they read files from `../data/`
 | File (save in `data/`) | Where to get it | Unlocks |
 | --- | --- | --- |
 | (none: Census API) | ACS 2025 1-year PUMS and B01003 | 225% share, population for 2025 |
+| `psam_p06_<year>.csv` or `psam_p06_<year>_5yr.csv` (optional) | Census PUMS page, California person file (`csv_pca.zip`), renamed | Local alternative to the API in `build_training_row.ipynb`; large, kept out of git by `.gitignore` |
 
 `data/bls_cpi_us_1995_2009.xlsx` (added Nov 29) feeds RQ2 Section 1b (base years 1995-2009). `data/SD_inflation_FPL_analysis.xlsx` (SDHC's original 225% workbook, found Nov 29) feeds RQ2 Section 1c. `data/acs2024_5yr_s1701_zcta_ca.csv` (ACS 2024 5-year S1701, California ZCTAs) and `data/san_diego_county_zips.csv` (181 county ZIPs from zip-codes.com) feed RQ2 Section 7. `data/RPPSERVERENT41740.csv` (BEA housing-rent price parity, 2008-2024, from FRED) and `data/hud_fy26_fmrs_revised.xlsx` (HUD FY2026 county FMRs; only a malformed metadata date removed so pandas can read it) and `data/acs2024_b25031_us_san_diego.csv` / `data/acs2025_b25031_us_san_diego.csv` feed RQ2 Section 3. `data/SMU06417400500000001.csv` and `data/SMU06417400500000011.csv` (FRED, Jan 2010 to Oct 2026) feed RQ3/RQ4 Section 4b; `data/SMU06417400500000001SA.csv` (FRED's seasonally adjusted employment) feeds Section 4c.
 
@@ -24,7 +25,7 @@ Run each notebook from this `notebooks/` folder; they read files from `../data/`
 
 ## Census API key
 
-`build_training_row.ipynb` reads the key from `CENSUS_API_KEY`. Either put it in a `.env` file at the repo root (see the repo README) or set it as a Windows environment variable (`setx CENSUS_API_KEY "your_key"`, then restart VS Code). The notebook never prints the key.
+`build_training_row.ipynb` and `rq2_threshold.ipynb` (Section 7, ZIP-level counts) read the key from `CENSUS_API_KEY`. Section 7 also works without it: the request is small enough to run keyless, and if the API can't be reached it uses `data/acs2024_5yr_s1701_zcta_ca.csv`. To set the key, either put it in a `.env` file at the repo root (see the repo README) or set it as a Windows environment variable (`setx CENSUS_API_KEY "your_key"`, then restart VS Code). Neither notebook prints the key.
 
 ## Sharing as HTML
 
