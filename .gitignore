@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Large Census microdata (download locally; see notebooks/README.md)
+data/psam_*.csv
+data/csv_*.zip
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/settings.json
