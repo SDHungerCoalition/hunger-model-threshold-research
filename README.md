@@ -4,6 +4,29 @@ UC San Diego MS in Computational Social Science capstone with the San Diego Hung
 
 Team: Rosey Gutierrez, Yufei Meng, Sylvia Zuniga. SDHC host: Devanshi Singh. Faculty Advisor: Will Styler. 
 
+## Why the threshold matters
+
+**What is it?** SDHC counts someone as nutrition insecure if their household income is below a set multiple of the federal poverty guidelines, currently 225%. In 2026 that is \$74,250 a year for a family of four. The line is meant to mark the income below which a household cannot afford three healthy meals a day in San Diego. Everything downstream depends on it: the monthly model is trained on the share of San Diegans below the line, the county estimate is split across ZIP codes by the share below it, and the meal gap starts from that population.
+
+**Why revisit it?** The poverty guidelines are the same across the 48 contiguous states and D.C., so a local line has to account for San Diego's costs. The 225% figure came from adjusting the 1982 guidelines for San Diego inflation, which understates the cost that sets San Diego apart most: rents about 80% above the national level. Adjusting for housing with the federal Supplemental Poverty Measure method gives about 280%. SDHC's food-spending data show households above 225% still spend well short of a healthy diet, so the current line leaves out people in the same situation as those it counts. (`notebooks/rq2_threshold.ipynb`)
+
+**What raising it would do.** At 280% the October 2026 estimate rises from about 744,000 to 989,000 people (22% to 30% of the county), and at 300% to about 1,069,000. The count grows smoothly, by roughly 40,000-48,000 people for every 10 points, and the trend over time keeps the same shape, so year-to-year comparisons still hold. The model fits as well at 280% as at 225% and its uncertainty barely changes, so the switch needs a new training target, not a new model. The main practical cost is at the ZIP level: Census publishes ZIP counts below 200% and 300% but not 280%, so a 280% line needs a ZIP-level estimate between the two. (`notebooks/threshold_comparison.ipynb`)
+
+**What it doesn't measure:** Any income line measures economic access only. It assumes households above it have the knowledge, time and physical access to turn adequate income into healthy, culturally appropriate meals; diet quality, cultural fit and physical access would need survey or local data.
+
+## Summary / FAQ 
+
+The key point is that the threshold is a ceiling, not a band. "Below 280% FPL" means everyone from 0% up to 280%, so raising the line only adds people at the top. Nobody below 225% is dropped.
+
+**Nested groups:** everyone below 225% is also below 280%. In 2024, 25.3% of San Diegans were below 225%. Raising the line to 280% keeps all of them and adds the next 7.8%, for 33.1% in total. The training-targets table in the notebook shows this every year, since the shares always rise from left to right.
+
+Ultimately, raising the FPL threshold widens the count rather than shifting it: everyone below 225% FPL is still included at 280%, and the change adds households between 225% and 280% whose food spending also falls short of a healthy diet. It works like a height line on a measuring stick. Raising the line from 5'6" to 6'0" doesn't stop counting the people under 5'6"; it adds those between 5'6" and 6'0".
+
+**But wouldn't a bigger count spread attention or resources thinner?**
+
+The meal gap is built by income band. Each band has its own food spending, so the lower-income households still show the largest shortfall per person. Adding people above 225% adds their (smaller) gap to the total; it doesn't shrink anyone else's.
+
+
 ## Repository layout
 
 | Folder | Contents |
