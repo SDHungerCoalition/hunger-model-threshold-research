@@ -26,7 +26,7 @@ Run each notebook from this `notebooks/` folder; they read files from `../data/`
 
 `data/CASAND5URN.csv`, `data/CASAND5LFN.csv` (FRED, 1990-Sep 2026), `data/bls_cpi_sd_2025.xlsx` (BLS CUURS49ESA0, 2023-2025) and `data/acs2025_b01003_us_san_diego.csv` (ACS 2025 1-year population) added Nov 29 for the 2025 training row.
 
-## Why does the threshold matter
+## What is the FPL threshold
 
 See **The FPL threshold** in the repo README for the short version. In these notebooks: `rq2_threshold.ipynb` asks *where* the line should be, and `threshold_comparison.ipynb` asks *what changes* if it moves.
 
