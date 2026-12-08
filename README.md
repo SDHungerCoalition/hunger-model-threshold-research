@@ -4,7 +4,7 @@ UC San Diego MS in Computational Social Science capstone with the San Diego Hung
 
 Team: Rosey Gutierrez, Yufei Meng, Sylvia Zuniga. SDHC host: Devanshi Singh. Faculty Advisor: Will Styler. 
 
-## Why the threshold matters
+## The FPL threshold
 
 **What is it?** SDHC counts someone as nutrition insecure if their household income is below a set multiple of the federal poverty guidelines, currently 225%. In 2026 that is \$74,250 a year for a family of four. The line is meant to mark the income below which a household cannot afford three healthy meals a day in San Diego. Everything downstream depends on it: the monthly model is trained on the share of San Diegans below the line, the county estimate is split across ZIP codes by the share below it, and the meal gap starts from that population.
 
